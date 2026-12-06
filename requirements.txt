@@ -1,0 +1,8 @@
+# Versions used for the public-code smoke checks (Python 3.12).
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+scikit-learn==1.4.2
+mne==1.11.0
+joblib==1.4.2
+threadpoolctl==2.2.0
